@@ -1,0 +1,311 @@
+:root{
+    --bg: #f6f4f1;
+    --card: #ffffff;
+    --accent: #e8cfc4;
+    --text: #333;
+    --soft: #888;
+}
+
+
+body{
+    background: #f6f4f1;
+    color: #333;
+    font-family: system-ui, sans-serif;
+    padding: 20px;
+}
+
+
+.container{
+    width: 95%;
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 14px;
+}
+
+
+h1, h2, h3, h4, p{
+    text-align: center;
+}
+
+
+.dashboard_card{
+    background: #fafafa;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.dashboard_card button{
+    width: 100%;
+    max-width: 280px;
+}
+
+
+.primary_card{
+    background: #fafafa;
+}
+
+
+.planner_actions, .button_group_primary, .button_group_secondary{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px
+}
+
+
+.meal-row{
+    flex-wrap: wrap;
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+
+.meal-row select, .meal-row label{
+    width: 100%;
+    max-width: 250px;
+}
+
+
+.hidden{
+    display: none;
+}
+
+
+.button_group_secondary{
+    margin-top: 15px;     
+}
+
+
+button{
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background: #e8cfc4;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+
+button:hover{
+    background: #e0bfb1;
+    transform: scale(1.03);
+}
+
+
+.day-section{
+    background: #fafafa;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+
+#feedback{
+    text-align: center;
+    margin-bottom: 15px;
+    opacity: 0;
+    transition: opacity .3s;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #e8cfc4;
+    color: #333;
+    font-weight: 500;
+}
+
+
+#feedback.show{
+    opacity: 1;
+}
+
+
+#manage_meals{
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #fafafa;
+    border-radius: 12px;
+}
+
+
+#manage_meals h4{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+.manage-meal-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    background: white;
+    border-radius: 8px;
+    padding: 4px 8px;
+}
+
+
+.manage-meal-row span{
+    font-size: 1rem;
+}
+
+
+.manage-meal-row button{
+    background: transparent;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+
+.manage-meal-row button:hover{
+    background: #f2f2f2;
+
+}
+
+
+#shopping_list li, #extras_list li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: #f9f9f9;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+#shopping_list button, #extras_list button{
+    margin-left: auto;
+    background: transparent;
+    color: #333;
+    border-radius: 6px;
+    padding: 2px 6px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#shopping_list button:hover, #extras_list button:hover{
+    background: transparent;
+}
+
+
+#view_shopping h3{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+.planner_actions{
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+
+#overview_day_selector{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+#overview_day_selector select{
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #fff;
+    cursor: pointer;
+}
+
+
+#overview_content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.overview-day{
+    width: 100%;         
+    max-width: 600px; 
+    background: #fafafa;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 0 auto;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+
+.overview-day h3{
+    margin: 0;
+    font-size: 1em;
+    text-align: center;  
+    cursor: pointer;
+}
+
+
+.overview-day-content{
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+    gap: 5px;
+    padding: 0;
+    align-items: center;
+    text-align: center;
+
+}
+
+.overview-day-content li{
+    font-size: 1em;
+}
+
+
+.overview-day-content.hidden{
+    display: none;
+}
+
+
+#report{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+
+.report-card{
+    background: #fafafa;
+    border-radius: 14px;
+    padding: 16px;
+    text-align: center;
+}
+
+
+.report-card h3{
+    margin-bottom: 8px;
+    font-size: 1em;
+}
+
+
+.report-card p{
+    margin: 4px;
+    color: #555;
+    font-size: 0.95em;
+}
